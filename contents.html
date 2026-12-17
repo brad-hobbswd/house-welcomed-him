@@ -193,9 +193,19 @@ gap:30px;
 
 }
 
-.chapter{
+ .chapter{
+
+display:flex;
+
+flex-direction:column;
+
+min-height:260px;
 
 padding:32px;
+
+color:inherit;
+
+text-decoration:none;
 
 border-radius:22px;
 
@@ -287,6 +297,34 @@ margin-bottom:15px;
 color:var(--muted);
 
 font-size:.96rem;
+
+margin-top:auto;
+
+}
+
+.chapter:focus-visible{
+
+outline:2px solid var(--gold-soft);
+
+outline-offset:4px;
+
+}
+
+@media(max-width:640px){
+
+.chapter-grid{
+
+grid-template-columns:1fr;
+
+grid-auto-rows:auto;
+
+}
+
+.chapter{
+
+min-height:0;
+
+}
 
 }
 
@@ -421,7 +459,7 @@ Follow Elias through four stages of transformation. Every room reveals more than
 
 <div class="chapter-grid">
 
-<div class="chapter">
+<a class="chapter" href="chapter1.html">
 
 <div class="chapter-number">
 
@@ -441,9 +479,9 @@ Elias encounters a traveler whose arrival reveals a painful truth. Disorder insi
 
 </p>
 
-</div>
+</a>
 
-<div class="chapter">
+<a class="chapter" href="chapter2.html">
 
 <div class="chapter-number">
 
@@ -463,9 +501,9 @@ Old fears, buried regret, and hidden wounds rise into the light as Elias begins 
 
 </p>
 
-</div>
+</a>
 
-<div class="chapter">
+<a class="chapter" href="chapter3.html">
 
 <div class="chapter-number">
 
@@ -485,9 +523,9 @@ Peace gradually replaces heaviness as transformation begins shaping both the hom
 
 </p>
 
-</div>
+</a>
 
-<div class="chapter">
+<a class="chapter" href="chapter4.html">
 
 <div class="chapter-number">
 
@@ -507,7 +545,7 @@ The once neglected dwelling becomes a sanctuary where love, peace, and daily dev
 
 </p>
 
-</div>
+</a>
 
 </div>
 
