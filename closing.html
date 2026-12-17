@@ -347,5 +347,11 @@ Return Home
 
 </div>
 
+<div id="site-shared-footer"></div>
+<script>
+fetch("footer.html")
+  .then(response => response.text())
+  .then(markup => { document.getElementById("site-shared-footer").innerHTML = markup; });
+</script>
 </body>
 </html>
