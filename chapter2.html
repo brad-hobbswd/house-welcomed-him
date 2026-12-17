@@ -346,7 +346,7 @@ Next Chapter
 
 <div id="site-shared-footer"></div>
 <script>
-fetch("footer.html")
+fetch("footer.html?v=footer-v2")
   .then(response => response.text())
   .then(markup => { document.getElementById("site-shared-footer").innerHTML = markup; });
 </script>
