@@ -634,11 +634,12 @@ About Author
 
 </div>
 
-<footer class="book-footer"><div class="footer-grid">
-  <div class="footer-brand"><h3>The House That Welcomed Him</h3><p>A symbolic journey through forgotten rooms, healing, surrender, and preparing a dwelling place for the Spirit.</p></div>
-  <nav class="footer-links" aria-label="Explore"><h4>Explore</h4><a href="index.html">Home</a><a href="contents.html">Contents</a><a href="chapter1.html">Begin Reading</a><a href="about.html">About the Author</a></nav>
-  <div class="footer-support"><h4>Support &amp; Permissions</h4><p>These resources are free to read. Your support helps make future writing possible.</p><div class="donation-buttons"><a href="https://cash.app/$brad1gabe" target="_blank" rel="noopener noreferrer" class="donate-btn">Cash App</a><a href="https://paypal.me/brad1god" target="_blank" rel="noopener noreferrer" class="donate-btn">PayPal</a></div></div>
-</div><p class="copyright">© 2026 Bradley Hobbs. All rights reserved.</p></footer>
+<div id="site-shared-footer"></div>
+<script>
+fetch("footer.html")
+  .then(response => response.text())
+  .then(markup => { document.getElementById("site-shared-footer").innerHTML = markup; });
+</script>
 </div>
 
 </body>
